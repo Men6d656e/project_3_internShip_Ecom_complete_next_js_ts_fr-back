@@ -68,6 +68,7 @@ function NewProductAdd() {
     },
   });
 
+  console.log(message)
   async function onSubmit(values: z.infer<typeof fromSchema>) {
     console.log(values);
     const formData = new FormData();

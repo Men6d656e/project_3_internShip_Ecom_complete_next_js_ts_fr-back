@@ -1,13 +1,9 @@
 "use client";
 import {
-  allProducts,
-  deleteProduct,
-  ProductType,
   RequestResponse,
   SerializedCart,
 } from "@/actions/dashboard";
 import {
-  addtoCart,
   GetUsersCarts,
   removeFromCartServer,
 } from "@/actions/products";
@@ -21,16 +17,14 @@ import {
 } from "@/components/ui/card";
 import { Loader } from "lucide-react";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
 import React, { useEffect, useState } from "react";
 import { toast } from "sonner";
 
 function HomePageOfUser() {
-  const [message, setMessage] = useState<String | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
   const [data, setdata] = useState<SerializedCart[] | undefined>(undefined);
   const [loading, setLoading] = useState(false);
 
-  const router = useRouter();
 
   const initialFetch = async () => {
     setLoading(true);

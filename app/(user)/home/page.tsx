@@ -1,7 +1,6 @@
 "use client";
 import {
   allProducts,
-  deleteProduct,
   ProductType,
   RequestResponse,
 } from "@/actions/dashboard";
@@ -21,11 +20,10 @@ import React, { useEffect, useState } from "react";
 import { toast } from "sonner";
 
 function HomePageOfUser() {
-  const [message, setMessage] = useState<String | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
   const [data, setdata] = useState<ProductType[] | undefined>(undefined);
   const [loading, setLoading] = useState(false);
 
-  const router = useRouter();
 
   const initialFetch = async () => {
     setLoading(true);

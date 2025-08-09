@@ -18,7 +18,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Loader } from "lucide-react";
-import { createProduct, updateProduct } from "@/actions/products";
+import { updateProduct } from "@/actions/products";
 import { usePathname, useRouter } from "next/navigation";
 import {
   getSingleProduct,
@@ -104,6 +104,7 @@ function UpdateProduct() {
       router.push("/allproducts");
     }
   }
+  console.log(message);
 
   // initial fetch
   const initialFetch = async () => {

@@ -16,7 +16,7 @@ interface DashboardApiResponse {
 }
 
 function DashboardPage() {
-  const [message, setMessage] = useState<String | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
   const [data, setdata] = useState<DashboardApiResponse | undefined>(undefined);
   const [loading, setLoading] = useState(false);
   const router = useRouter();

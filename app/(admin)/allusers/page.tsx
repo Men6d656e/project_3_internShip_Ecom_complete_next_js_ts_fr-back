@@ -14,8 +14,8 @@ import { Loader } from "lucide-react";
 import { useRouter } from "next/navigation";
 import React, { useEffect, useState } from "react";
 
-function page() {
-  const [message, setMessage] = useState<String | null>(null);
+function Allusers() {
+  const [message, setMessage] = useState<string | null>(null);
   const [data, setdata] = useState<UserType[] | undefined>(undefined);
   const [loading, setLoading] = useState(false);
   const router = useRouter();
@@ -97,4 +97,4 @@ function page() {
   );
 }
 
-export default page;
+export default Allusers;

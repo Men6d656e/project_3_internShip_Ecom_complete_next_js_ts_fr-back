@@ -20,7 +20,7 @@ import React, { useEffect, useState } from "react";
 import { toast } from "sonner";
 
 function AllProductsPage() {
-  const [message, setMessage] = useState<String | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
   const [data, setdata] = useState<ProductType[] | undefined>(undefined);
   const [loading, setLoading] = useState(false);
 

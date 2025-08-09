@@ -23,11 +23,12 @@ import { toast } from "sonner";
 function DynamicUserPage() {
   const params = useParams();
   const userId = params.id as string;
-  const [message, setMessage] = useState<String | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
   const [data, setdata] = useState<UserType | undefined>(undefined);
   const [loading, setLoading] = useState(false);
   const [carts, setCarts] = useState<SerializedCart[] | undefined>(undefined);
 
+  console.log(message)
   const initialFetch = async () => {
     setLoading(true);
     try {

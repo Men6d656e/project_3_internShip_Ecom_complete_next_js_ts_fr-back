@@ -95,7 +95,7 @@ export async function POST(req: Request) {
 
       case "user.updated":
         const updatedUserClerkId = evt.data.id;
-        const updatedFields: Record<string, any> = {};
+        const updatedFields: Record<string, undefined | string> = {};
         if (evt.data.username) {
           updatedFields.username = evt.data.username;
         }
